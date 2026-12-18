@@ -120,10 +120,13 @@ img.hs-product-bg{object-fit:cover;filter:blur(32px) saturate(1.15) brightness(.
 img.hs-product-fg{object-fit:contain;object-position:right center;padding:clamp(16px,6vw,72px);filter:drop-shadow(0 20px 40px rgba(0,0,0,.45))}
 @media(max-width:700px){img.hs-product-fg{object-position:center}}
 
-/* Opening slide: the interactive India map (HeroIndia) owns its own sizing/positioning via hero-india.css
-   (it fits itself to this slide's box, same 16:9 banner reference). This class only needs to behave like
-   every other slide in the carousel. */
+/* Opening slide: the designed India-map graphic (brand lockup, "Taste India From Home" copy, the
+   263+ foods/28 states/8 UTs stat row) is the backdrop and the slide's link to /india-map; the
+   interactive India map (HeroIndia) owns its own sizing/positioning via hero-india.css (it fits itself
+   to this slide's box, same 16:9 banner reference) and paints on top of the graphic. */
 .hs-slide-banner{display:block}
+.ri-banner-link{position:absolute;inset:0;display:block}
+img.hs-banner-fg{object-fit:contain}
 .hs-shade-product{background:linear-gradient(90deg,rgba(25,10,6,.92),rgba(25,10,6,.55) 55%,rgba(25,10,6,.1))}
 .hs-title-product{font-size:clamp(32px,4.5vw,56px)}
 .hs-copy-product .price-tag{margin:4px 0 10px}

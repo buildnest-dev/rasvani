@@ -2,8 +2,7 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { PriceTag } from '@/components/price-tag';
 import { productImage } from '@/lib/food-images';
 import { HeroIndia } from '@/components/hero-india';
@@ -11,6 +10,14 @@ import type { Product } from '@/lib/firebase/catalogue';
 
 /** A packed, sellable product shown in the hero — not a stock photo. */
 export type HeroProduct = Pick<Product, 'id' | 'slug' | 'name' | 'image' | 'makerDistrict' | 'pricePaise' | 'mrpPaise'>;
+
+// The designed India-map graphic (brand lockup, "Taste India From Home" copy and the 263+ foods/28
+// states/8 UTs stat row) sits behind the interactive HeroIndia map as its backdrop and link to
+// /india-map; HeroIndia only adds the hover/click food-plate layer on top of it.
+const banner = {
+  image: '/images/rasvani-india-catalogue-hero.webp', href: '/india-map',
+  alt: 'Rasvani, Taste India From Home: a nationwide collection of regional traditional foods, explore regional foods by hovering over a state or union territory on the India map — 263+ traditional foods, 28 states and 8 union territories, verified local producers, hygienic and quality assured, long-lasting dry foods, pan-India delivery.',
+};
 
 // Shown only if there are no live products yet, so the homepage never ships with an empty hero.
 const fallbackSlides = [
@@ -20,7 +27,7 @@ const fallbackSlides = [
 
 /** Full-width rotating banner. Auto-advances every 5 s, pauses on hover/focus or when the user presses pause. */
 export function HeroSlider({ products = [] }: { products?: HeroProduct[] }) {
-  const router = useRouter();
+  const bannerLink = useRef<HTMLAnchorElement>(null);
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const [hover, setHover] = useState(false);
@@ -51,7 +58,11 @@ export function HeroSlider({ products = [] }: { products?: HeroProduct[] }) {
     {slides.map((slide, i) => {
       const on = i === index;
       if (slide.kind === 'banner') return <div key={slide.key} className={`hs-slide hs-slide-banner${on ? ' on' : ''}`} aria-hidden={!on}>
-        <HeroIndia on={on} openMap={() => router.push('/india-map')} hold={setExploring} />
+        <Link ref={bannerLink} href={banner.href} className="ri-banner-link" aria-label={`${banner.alt} — opens the India map`} tabIndex={on ? 0 : -1}>
+          <Image aria-hidden="true" alt="" src={banner.image} fill sizes="(max-width: 700px) 100vw, 1999px" priority={i === 0} className="hs-product-bg" />
+          <Image src={banner.image} alt={banner.alt} fill sizes="(max-width: 700px) 100vw, 1999px" priority={i === 0} className="hs-banner-fg" />
+        </Link>
+        <HeroIndia on={on} openMap={() => bannerLink.current?.click()} hold={setExploring} />
       </div>;
       if (slide.kind === 'product') return <div key={slide.key} className={`hs-slide hs-slide-product${on ? ' on' : ''}`} aria-hidden={!on} role="group" aria-label={`${i + 1} of ${slides.length}`}>
         <div className="hs-product-art">{slide.image ? <>
