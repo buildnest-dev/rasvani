@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { biharHomeFoodItems } from '@/lib/bihar-home-food-items';
 import { HeroSlider, type HeroProduct } from '@/components/hero-slider';
+import { BiharFoodsGrid, type BiharFoodCard } from '@/components/bihar-foods-grid';
 import { regions } from '@/lib/regions';
 
 const featuredNames = ['Silao Khaja', 'Thekua', 'Tilkut', 'Sattu Ladoo'];
@@ -10,10 +11,22 @@ const featured = featuredNames
   .filter((item): item is NonNullable<typeof item> => Boolean(item));
 const states = regions.slice(0, 28);
 
+const famousFoodCards: BiharFoodCard[] = biharHomeFoodItems.map((item) => ({
+  id: item.id, name: item.name, category: item.category, image: item.image, imageAlt: item.imageAlt, href: item.href,
+  place: item.associations[0]?.label ?? 'Across Bihar',
+  group: /sweet/i.test(item.category) || /(laddoo|ladoo|laddu|khaja|tilkut|anarsa|peda|barfi|gujiya|perukia|balushahi|jamun)/i.test(item.name) ? 'sweets' : /snack/i.test(item.category) ? 'snacks' : 'other',
+}));
+
 /** India-first landing page. Bihar is the only live state today; every other state is marked "soon". */
 export function HomeLanding({ heroProducts = [] }: { heroProducts?: HeroProduct[] }) {
   return <div className="landing">
     <HeroSlider products={heroProducts} />
+
+    <section className="wrap bh-section" aria-labelledby="bh-famous-h">
+      <div className="bh-head"><div><span className="eyebrow">FAMOUS FOODS OF BIHAR</span><h2 id="bh-famous-h">Traditional Bihari specialities</h2><p className="lp-sub">Foods Bihar is known for. Illustrative images; availability to order depends on our bakers.</p></div></div>
+      <BiharFoodsGrid items={famousFoodCards} />
+    </section>
+
     <section className="hs-search"><div className="wrap">
       <form action="/explore-india" method="get" role="search" className="lp-search">
         <label className="sr-only" htmlFor="lp-q">Search regional foods</label>

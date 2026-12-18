@@ -2,8 +2,6 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ProductCard } from '@/components/product-card';
-import { BiharFoodsGrid, type BiharFoodCard } from '@/components/bihar-foods-grid';
-import { biharHomeFoodItems } from '@/lib/bihar-home-food-items';
 import { loadVisibleProducts } from '@/lib/firebase/catalogue';
 
 export const metadata: Metadata = {
@@ -11,12 +9,6 @@ export const metadata: Metadata = {
   description: 'Famous traditional vegetarian foods of Bihar. Order home-made Bihari foods online for delivery in Bihar or collect from a partner shop.',
 };
 export const dynamic = 'force-dynamic';
-
-const cards: BiharFoodCard[] = biharHomeFoodItems.map((item) => ({
-  id: item.id, name: item.name, category: item.category, image: item.image, imageAlt: item.imageAlt, href: item.href,
-  place: item.associations[0]?.label ?? 'Across Bihar',
-  group: /sweet/i.test(item.category) || /(laddoo|ladoo|laddu|khaja|tilkut|anarsa|peda|barfi|gujiya|perukia|balushahi|jamun)/i.test(item.name) ? 'sweets' : /snack/i.test(item.category) ? 'snacks' : 'other',
-}));
 
 export default async function BiharPage() {
   const { products, configured, failed } = await loadVisibleProducts();
@@ -38,11 +30,6 @@ export default async function BiharPage() {
         : products.length === 0 ? <div className="shop-empty"><h3>New foods are being added.</h3><p>Our first home bakers are joining. Order will open here very soon.</p></div>
         : <div className="shop-grid">{products.map((product) => <ProductCard key={product.id} product={product} heading="h3" />)}</div>}
       <p className="notice">Home delivery in selected areas of Bihar, or order online and collect from a shop. Pay by cash or UPI. We call you to confirm every order.</p>
-    </section>
-
-    <section className="wrap bh-section" aria-labelledby="bh-famous-h">
-      <div className="bh-head"><div><span className="eyebrow">FAMOUS FOODS OF BIHAR</span><h2 id="bh-famous-h">Traditional Bihari specialities</h2><p className="lp-sub">Foods Bihar is known for. Illustrative images; availability to order depends on our bakers.</p></div></div>
-      <BiharFoodsGrid items={cards} />
     </section>
 
     <section className="bh-why"><div className="wrap">
