@@ -60,7 +60,8 @@
 @media(max-width:900px){.pd-grid{grid-template-columns:1fr}.pd-related-row{grid-template-columns:1fr}}
 /* Bihar page */
 .bh-hero{position:relative;min-height:380px;display:grid;align-items:end;color:#fff;overflow:hidden}
-.bh-hero img{object-fit:cover}
+.bh-hero img{object-fit:cover;object-position:center 60%}
+.bh-hero-food-label{position:absolute;right:16px;bottom:10px;z-index:1;padding:3px 8px;border-radius:4px;background:rgba(40,16,12,.75);font-size:12px;line-height:1.4;color:#fff}
 .bh-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(40,16,12,.86),rgba(40,16,12,.35) 70%,rgba(40,16,12,.1))}
 .bh-hero-copy{position:relative;padding-top:90px;padding-bottom:44px}
 .bh-hero-copy h1{font:500 clamp(52px,7vw,92px)/1 var(--serif);margin:6px 0 10px}
@@ -77,6 +78,30 @@
 .bh-card{display:grid;gap:3px;align-content:start;background:var(--paper);border:1px solid var(--line);border-radius:4px 16px 4px 4px;overflow:hidden;padding-bottom:12px;transition:transform .2s,box-shadow .2s}
 .bh-card:hover{transform:translateY(-4px);box-shadow:0 16px 30px rgba(62,39,24,.13)}
 .bh-card-img{position:relative;display:block;aspect-ratio:4/3;background:#eee4d5}.bh-card-img img{object-fit:cover}
+
+.bh-card-img[data-food-motion] {
+  overflow: clip;
+  isolation: isolate;
+}
+
+.bh-photo-effects,
+.bh-food-render {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.bh-photo-effects {
+  display: none;
+  opacity: var(--food-stage, 0);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .bh-card-img[data-food-playing] .bh-photo-effects { display: block }
+}
+
 .bh-card strong{font:600 15px var(--sans);padding:10px 12px 0}.bh-card small{padding:0 12px;font-size:11px;color:var(--muted)}.bh-card em{padding:0 12px;font-style:normal;font-size:12px;color:var(--terracotta)}
 .bh-why{background:var(--paper);border-top:1px solid var(--line);margin-top:48px;padding:38px 0}
 .bh-why h2{font:500 28px var(--serif);color:var(--maroon);margin:0 0 18px}
