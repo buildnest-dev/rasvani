@@ -1,0 +1,2324 @@
+{
+ "1": {
+  "name": "Jammu & Kashmir",
+  "origin": [
+   956,
+   160
+  ],
+  "label": [
+   783,
+   148
+  ],
+  "icon": [
+   49,
+   869,
+   149
+  ],
+  "foods": [
+   [
+    123,
+    "Saffron"
+   ],
+   [
+    23,
+    "Walnuts"
+   ],
+   [
+    121,
+    "Kulcha"
+   ],
+   [
+    122,
+    "Tsochwor"
+   ],
+   [
+    147,
+    "Bakarkhani"
+   ],
+   [
+    80,
+    "Almonds"
+   ],
+   [
+    24,
+    "Dried Apricots"
+   ],
+   [
+    82,
+    "Roath"
+   ],
+   [
+    79,
+    "Dried Apples"
+   ],
+   [
+    125,
+    "Kishmish"
+   ]
+  ],
+  "lines": [
+   "Jammu &",
+   "Kashmir"
+  ],
+  "size": 22,
+  "width": 104,
+  "end": [
+   869,
+   149
+  ]
+ },
+ "2": {
+  "name": "Himachal Pradesh",
+  "origin": [
+   1013,
+   216
+  ],
+  "label": [
+   1246,
+   181
+  ],
+  "icon": [
+   54,
+   1089,
+   181
+  ],
+  "foods": [
+   [
+    146,
+    "Sepu Vadi"
+   ],
+   [
+    84,
+    "Babru"
+   ],
+   [
+    79,
+    "Apple Chips"
+   ],
+   [
+    23,
+    "Walnuts"
+   ],
+   [
+    24,
+    "Dried Apricots"
+   ],
+   [
+    77,
+    "Chhurpi"
+   ],
+   [
+    80,
+    "Almonds"
+   ],
+   [
+    78,
+    "Roasted Barley"
+   ],
+   [
+    135,
+    "Kuttu Roti"
+   ],
+   [
+    76,
+    "Khapse"
+   ]
+  ],
+  "lines": [
+   "Himachal Pradesh"
+  ],
+  "size": 22,
+  "width": 199,
+  "end": [
+   1089,
+   181
+  ]
+ },
+ "3": {
+  "name": "Punjab",
+  "origin": [
+   956,
+   239
+  ],
+  "label": [
+   821,
+   222
+  ],
+  "icon": [
+   51,
+   904,
+   221
+  ],
+  "foods": [
+   [
+    4,
+    "Pinni"
+   ],
+   [
+    5,
+    "Mathri"
+   ],
+   [
+    18,
+    "Rewri"
+   ],
+   [
+    106,
+    "Makki Roti"
+   ],
+   [
+    8,
+    "Namak Pare"
+   ],
+   [
+    9,
+    "Shakkarpare"
+   ],
+   [
+    11,
+    "Besan Ladoo"
+   ],
+   [
+    119,
+    "Gajak"
+   ],
+   [
+    45,
+    "Gur"
+   ],
+   [
+    17,
+    "Til Patti"
+   ]
+  ],
+  "lines": [
+   "Punjab"
+  ],
+  "size": 22,
+  "width": 81,
+  "end": [
+   867.5,
+   222
+  ]
+ },
+ "4": {
+  "name": "Chandigarh",
+  "origin": [
+   1003,
+   246
+  ],
+  "label": [
+   810,
+   274
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    5,
+    "Mathri"
+   ],
+   [
+    4,
+    "Atta Pinni"
+   ],
+   [
+    18,
+    "Rewri"
+   ],
+   [
+    119,
+    "Gajak"
+   ],
+   [
+    8,
+    "Namak Pare"
+   ],
+   [
+    9,
+    "Shakkarpare"
+   ],
+   [
+    22,
+    "Nankhatai"
+   ],
+   [
+    11,
+    "Besan Ladoo"
+   ],
+   [
+    12,
+    "Soan Papdi"
+   ],
+   [
+    20,
+    "Peanut Chikki"
+   ]
+  ],
+  "lines": [
+   "Chandigarh"
+  ],
+  "size": 22,
+  "width": 129,
+  "end": [
+   880.5,
+   274
+  ]
+ },
+ "5": {
+  "name": "Uttarakhand",
+  "origin": [
+   1070,
+   260
+  ],
+  "label": [
+   1217,
+   244
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    83,
+    "Bal Mithai"
+   ],
+   [
+    82,
+    "Roat"
+   ],
+   [
+    79,
+    "Dried Apple"
+   ],
+   [
+    23,
+    "Walnuts"
+   ],
+   [
+    60,
+    "Mandua Ladoo"
+   ],
+   [
+    80,
+    "Almonds"
+   ],
+   [
+    85,
+    "Singhal"
+   ],
+   [
+    84,
+    "Pua"
+   ],
+   [
+    135,
+    "Kuttu Roti"
+   ],
+   [
+    17,
+    "Til Patti"
+   ]
+  ],
+  "lines": [
+   "Uttarakhand"
+  ],
+  "size": 22,
+  "width": 142,
+  "end": [
+   1140,
+   244
+  ]
+ },
+ "6": {
+  "name": "Haryana",
+  "origin": [
+   980,
+   294
+  ],
+  "label": [
+   765,
+   322
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    5,
+    "Mathri"
+   ],
+   [
+    107,
+    "Churma"
+   ],
+   [
+    18,
+    "Rewri"
+   ],
+   [
+    4,
+    "Pinni"
+   ],
+   [
+    119,
+    "Gajak"
+   ],
+   [
+    11,
+    "Besan Ladoo"
+   ],
+   [
+    106,
+    "Makki Roti"
+   ],
+   [
+    8,
+    "Namak Pare"
+   ],
+   [
+    9,
+    "Shakkarpare"
+   ],
+   [
+    45,
+    "Gur"
+   ]
+  ],
+  "lines": [
+   "Haryana"
+  ],
+  "size": 22,
+  "width": 97,
+  "end": [
+   823,
+   322
+  ]
+ },
+ "7": {
+  "name": "Delhi",
+  "origin": [
+   1013,
+   306
+  ],
+  "label": [
+   1130,
+   295
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    6,
+    "Khasta Kachori"
+   ],
+   [
+    5,
+    "Mathri"
+   ],
+   [
+    18,
+    "Rewri"
+   ],
+   [
+    119,
+    "Gajak"
+   ],
+   [
+    12,
+    "Soan Papdi"
+   ],
+   [
+    22,
+    "Nankhatai"
+   ],
+   [
+    16,
+    "Jalebi"
+   ],
+   [
+    13,
+    "Gujiya"
+   ],
+   [
+    10,
+    "Kaju Katli"
+   ],
+   [
+    150,
+    "Mini Samosa"
+   ]
+  ],
+  "lines": [
+   "Delhi"
+  ],
+  "size": 22,
+  "width": 62,
+  "end": [
+   1093,
+   295
+  ]
+ },
+ "8": {
+  "name": "Rajasthan",
+  "origin": [
+   916,
+   383
+  ],
+  "label": [
+   920,
+   404
+  ],
+  "icon": [
+   56,
+   913,
+   357
+  ],
+  "foods": [
+   [
+    15,
+    "Bikaneri Bhujia"
+   ],
+   [
+    14,
+    "Ghevar"
+   ],
+   [
+    107,
+    "Churma"
+   ],
+   [
+    108,
+    "Baati"
+   ],
+   [
+    6,
+    "Dal Kachori"
+   ],
+   [
+    17,
+    "Til Patti"
+   ],
+   [
+    5,
+    "Mathri"
+   ],
+   [
+    11,
+    "Besan Ladoo"
+   ],
+   [
+    19,
+    "Balushahi"
+   ],
+   [
+    150,
+    "Mini Samosa"
+   ]
+  ],
+  "lines": [
+   "Rajasthan"
+  ],
+  "size": 22,
+  "width": 112
+ },
+ "9": {
+  "name": "Uttar Pradesh",
+  "origin": [
+   1112,
+   366
+  ],
+  "label": [
+   1112,
+   367
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    7,
+    "Agra Petha"
+   ],
+   [
+    21,
+    "Mathura Peda"
+   ],
+   [
+    6,
+    "Khasta Kachori"
+   ],
+   [
+    13,
+    "Gujiya"
+   ],
+   [
+    5,
+    "Mathri"
+   ],
+   [
+    8,
+    "Namak Pare"
+   ],
+   [
+    9,
+    "Shakkarpare"
+   ],
+   [
+    18,
+    "Rewri"
+   ],
+   [
+    119,
+    "Gajak"
+   ],
+   [
+    12,
+    "Soan Papdi"
+   ]
+  ],
+  "lines": [
+   "Uttar",
+   "Pradesh"
+  ],
+  "size": 22,
+  "width": 93
+ },
+ "10": {
+  "name": "Bihar",
+  "origin": [
+   1245,
+   386
+  ],
+  "label": [
+   1245,
+   389
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    26,
+    "Thekua"
+   ],
+   [
+    27,
+    "Silao Khaja"
+   ],
+   [
+    29,
+    "Makhana"
+   ],
+   [
+    36,
+    "Anarsa"
+   ],
+   [
+    30,
+    "Sattu Ladoo"
+   ],
+   [
+    33,
+    "Nimki"
+   ],
+   [
+    31,
+    "Murhi Lai"
+   ],
+   [
+    32,
+    "Katarni Chura"
+   ],
+   [
+    40,
+    "Chana Bhunja"
+   ],
+   [
+    35,
+    "Til Ladoo"
+   ]
+  ],
+  "lines": [
+   "Bihar"
+  ],
+  "size": 22,
+  "width": 63
+ },
+ "11": {
+  "name": "Sikkim",
+  "origin": [
+   1321,
+   334
+  ],
+  "label": [
+   1324,
+   287
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    85,
+    "Sel Roti"
+   ],
+   [
+    76,
+    "Khapse"
+   ],
+   [
+    77,
+    "Chhurpi"
+   ],
+   [
+    89,
+    "Kinema"
+   ],
+   [
+    135,
+    "Phapar Roti"
+   ],
+   [
+    86,
+    "Bamboo Shoots"
+   ],
+   [
+    90,
+    "Roasted Maize"
+   ],
+   [
+    134,
+    "Cardamom"
+   ],
+   [
+    97,
+    "Candied Ginger"
+   ],
+   [
+    140,
+    "Rice Crepes"
+   ]
+  ],
+  "lines": [
+   "Sikkim"
+  ],
+  "size": 22,
+  "width": 77,
+  "end": [
+   1324,
+   304.44
+  ]
+ },
+ "12": {
+  "name": "Arunachal Pradesh",
+  "origin": [
+   1480,
+   326
+  ],
+  "label": [
+   1470,
+   231
+  ],
+  "icon": [
+   56,
+   1470,
+   169
+  ],
+  "foods": [
+   [
+    76,
+    "Khapse"
+   ],
+   [
+    77,
+    "Chhurpi"
+   ],
+   [
+    92,
+    "Bamboo Rice"
+   ],
+   [
+    86,
+    "Bamboo Shoots"
+   ],
+   [
+    87,
+    "Dried Chillies"
+   ],
+   [
+    89,
+    "Soybeans"
+   ],
+   [
+    90,
+    "Roasted Maize"
+   ],
+   [
+    78,
+    "Roasted Barley"
+   ],
+   [
+    135,
+    "Kuttu Roti"
+   ],
+   [
+    23,
+    "Walnuts"
+   ]
+  ],
+  "lines": [
+   "Arunachal",
+   "Pradesh"
+  ],
+  "size": 22,
+  "width": 115,
+  "end": [
+   1468,
+   264
+  ]
+ },
+ "13": {
+  "name": "Nagaland",
+  "origin": [
+   1473,
+   381
+  ],
+  "label": [
+   1580,
+   363
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    89,
+    "Axone"
+   ],
+   [
+    87,
+    "Raja Mircha"
+   ],
+   [
+    86,
+    "Bamboo Shoots"
+   ],
+   [
+    92,
+    "Bamboo Rice"
+   ],
+   [
+    130,
+    "Rice Cakes"
+   ],
+   [
+    90,
+    "Roasted Maize"
+   ],
+   [
+    98,
+    "Dried Mushrooms"
+   ],
+   [
+    128,
+    "Black Sesame"
+   ],
+   [
+    99,
+    "Pumpkin Seeds"
+   ],
+   [
+    96,
+    "Dried Pineapple"
+   ]
+  ],
+  "lines": [
+   "Nagaland"
+  ],
+  "size": 22,
+  "width": 108,
+  "end": [
+   1520,
+   363
+  ]
+ },
+ "14": {
+  "name": "Manipur",
+  "origin": [
+   1472,
+   416
+  ],
+  "label": [
+   1572,
+   418
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    131,
+    "Kabok"
+   ],
+   [
+    88,
+    "Chak-Hao"
+   ],
+   [
+    132,
+    "Bora"
+   ],
+   [
+    95,
+    "Sweet Puffed Rice"
+   ],
+   [
+    86,
+    "Soibum"
+   ],
+   [
+    89,
+    "Hawaijar"
+   ],
+   [
+    90,
+    "Roasted Maize"
+   ],
+   [
+    87,
+    "Dried Chillies"
+   ],
+   [
+    128,
+    "Black Sesame"
+   ],
+   [
+    130,
+    "Rice Cakes"
+   ]
+  ],
+  "lines": [
+   "Manipur"
+  ],
+  "size": 22,
+  "width": 97,
+  "end": [
+   1517.5,
+   418
+  ]
+ },
+ "15": {
+  "name": "Mizoram",
+  "origin": [
+   1441,
+   460
+  ],
+  "label": [
+   1538,
+   478
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    94,
+    "Koat Pitha"
+   ],
+   [
+    130,
+    "Chhangban"
+   ],
+   [
+    89,
+    "Bekang"
+   ],
+   [
+    86,
+    "Bamboo Shoots"
+   ],
+   [
+    90,
+    "Roasted Maize"
+   ],
+   [
+    87,
+    "Mizo Chilli"
+   ],
+   [
+    99,
+    "Pumpkin Seeds"
+   ],
+   [
+    98,
+    "Dried Mushrooms"
+   ],
+   [
+    97,
+    "Candied Ginger"
+   ],
+   [
+    100,
+    "Sweet Potato Chips"
+   ]
+  ],
+  "lines": [
+   "Mizoram"
+  ],
+  "size": 22,
+  "width": 100,
+  "end": [
+   1482,
+   478
+  ]
+ },
+ "16": {
+  "name": "Tripura",
+  "origin": [
+   1411,
+   447
+  ],
+  "label": [
+   1474,
+   541
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    127,
+    "Awan Bangwi"
+   ],
+   [
+    96,
+    "Dried Pineapple"
+   ],
+   [
+    86,
+    "Bamboo Shoots"
+   ],
+   [
+    137,
+    "Coconut Naru"
+   ],
+   [
+    35,
+    "Til Naru"
+   ],
+   [
+    32,
+    "Chira"
+   ],
+   [
+    39,
+    "Muri"
+   ],
+   [
+    31,
+    "Murir Moa"
+   ],
+   [
+    47,
+    "Banana Chips"
+   ],
+   [
+    45,
+    "Gur"
+   ]
+  ],
+  "lines": [
+   "Tripura"
+  ],
+  "size": 22,
+  "width": 83,
+  "end": [
+   1461,
+   519
+  ]
+ },
+ "17": {
+  "name": "Meghalaya",
+  "origin": [
+   1399,
+   394
+  ],
+  "label": [
+   1497,
+   600
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    129,
+    "Pukhlein"
+   ],
+   [
+    93,
+    "Pumaloi"
+   ],
+   [
+    127,
+    "Pu Sla"
+   ],
+   [
+    130,
+    "Ja Shulia"
+   ],
+   [
+    86,
+    "Bamboo Shoots"
+   ],
+   [
+    128,
+    "Black Sesame"
+   ],
+   [
+    97,
+    "Candied Ginger"
+   ],
+   [
+    96,
+    "Dried Pineapple"
+   ],
+   [
+    90,
+    "Roasted Maize"
+   ],
+   [
+    100,
+    "Sweet Potato Chips"
+   ]
+  ],
+  "lines": [
+   "Meghalaya"
+  ],
+  "size": 22,
+  "width": 122,
+  "end": [
+   1390,
+   475,
+   1390,
+   573,
+   1427,
+   598
+  ]
+ },
+ "18": {
+  "name": "Assam",
+  "origin": [
+   1429,
+   373
+  ],
+  "label": [
+   1398,
+   310
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    91,
+    "Til Pitha"
+   ],
+   [
+    34,
+    "Narikol Laru"
+   ],
+   [
+    35,
+    "Tilor Laru"
+   ],
+   [
+    31,
+    "Murir Laru"
+   ],
+   [
+    32,
+    "Chira"
+   ],
+   [
+    39,
+    "Muri"
+   ],
+   [
+    137,
+    "Gur Narikol Laru"
+   ],
+   [
+    94,
+    "Kol Pitha"
+   ],
+   [
+    86,
+    "Bamboo Shoots"
+   ],
+   [
+    87,
+    "Bhut Jolokia"
+   ]
+  ],
+  "lines": [
+   "Assam"
+  ],
+  "size": 22,
+  "width": 76,
+  "end": [
+   1398,
+   327.44
+  ]
+ },
+ "19": {
+  "name": "West Bengal",
+  "origin": [
+   1310,
+   478
+  ],
+  "label": [
+   1316,
+   551
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    31,
+    "Joynagar Moa"
+   ],
+   [
+    101,
+    "Sandesh"
+   ],
+   [
+    102,
+    "Mihidana"
+   ],
+   [
+    137,
+    "Narkel Naru"
+   ],
+   [
+    33,
+    "Nimki"
+   ],
+   [
+    49,
+    "Aam Sotto"
+   ],
+   [
+    35,
+    "Til Naru"
+   ],
+   [
+    95,
+    "Murki"
+   ],
+   [
+    39,
+    "Muri"
+   ],
+   [
+    32,
+    "Chire"
+   ]
+  ],
+  "lines": [
+   "West Bengal"
+  ],
+  "size": 22,
+  "width": 137,
+  "end": [
+   1320,
+   534
+  ]
+ },
+ "20": {
+  "name": "Jharkhand",
+  "origin": [
+   1235,
+   451
+  ],
+  "label": [
+   1234,
+   448
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    26,
+    "Thekua"
+   ],
+   [
+    37,
+    "Arsa Roti"
+   ],
+   [
+    35,
+    "Til Ladoo"
+   ],
+   [
+    31,
+    "Murhi Lai"
+   ],
+   [
+    29,
+    "Makhana"
+   ],
+   [
+    40,
+    "Bhuna Chana"
+   ],
+   [
+    32,
+    "Chura"
+   ],
+   [
+    30,
+    "Sattu Ladoo"
+   ],
+   [
+    45,
+    "Gur"
+   ],
+   [
+    39,
+    "Murhi"
+   ]
+  ],
+  "lines": [
+   "Jharkhand"
+  ],
+  "size": 19,
+  "width": 101
+ },
+ "21": {
+  "name": "Odisha",
+  "origin": [
+   1198,
+   532
+  ],
+  "label": [
+   1194,
+   533
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    103,
+    "Puri Khaja"
+   ],
+   [
+    37,
+    "Arisa Pitha"
+   ],
+   [
+    104,
+    "Kakara Pitha"
+   ],
+   [
+    137,
+    "Nadia Ladu"
+   ],
+   [
+    31,
+    "Mudhi Mua"
+   ],
+   [
+    39,
+    "Mudhi"
+   ],
+   [
+    49,
+    "Amba Sadha"
+   ],
+   [
+    32,
+    "Chuda"
+   ],
+   [
+    35,
+    "Rasi Ladu"
+   ],
+   [
+    46,
+    "Papad"
+   ]
+  ],
+  "lines": [
+   "Odisha"
+  ],
+  "size": 22,
+  "width": 81
+ },
+ "22": {
+  "name": "Chhattisgarh",
+  "origin": [
+   1148,
+   501
+  ],
+  "label": [
+   1134,
+   503
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    109,
+    "Khurmi"
+   ],
+   [
+    136,
+    "Fara"
+   ],
+   [
+    37,
+    "Anarsa Pitha"
+   ],
+   [
+    46,
+    "Chawal Papad"
+   ],
+   [
+    31,
+    "Murra Laddu"
+   ],
+   [
+    32,
+    "Chiwda"
+   ],
+   [
+    39,
+    "Murra"
+   ],
+   [
+    40,
+    "Bhuna Chana"
+   ],
+   [
+    35,
+    "Til Laddu"
+   ],
+   [
+    41,
+    "Chiwda Mix"
+   ]
+  ],
+  "lines": [
+   "Chhattisgarh"
+  ],
+  "size": 18,
+  "width": 119
+ },
+ "23": {
+  "name": "Madhya Pradesh",
+  "origin": [
+   1039,
+   455
+  ],
+  "label": [
+   1032,
+   461
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    116,
+    "Ratlami Sev"
+   ],
+   [
+    6,
+    "Khasta Kachori"
+   ],
+   [
+    41,
+    "Poha Chivda"
+   ],
+   [
+    119,
+    "Morena Gajak"
+   ],
+   [
+    150,
+    "Mini Samosa"
+   ],
+   [
+    20,
+    "Peanut Chikki"
+   ],
+   [
+    11,
+    "Besan Ladoo"
+   ],
+   [
+    12,
+    "Soan Papdi"
+   ],
+   [
+    56,
+    "Namkeen Mix"
+   ],
+   [
+    13,
+    "Gujiya"
+   ]
+  ],
+  "lines": [
+   "Madhya",
+   "Pradesh"
+  ],
+  "size": 22,
+  "width": 93
+ },
+ "24": {
+  "name": "Gujarat",
+  "origin": [
+   854,
+   474
+  ],
+  "label": [
+   856,
+   475
+  ],
+  "icon": [
+   61,
+   744,
+   458
+  ],
+  "foods": [
+   [
+    51,
+    "Khakhra"
+   ],
+   [
+    53,
+    "Fafda"
+   ],
+   [
+    55,
+    "Gathiya"
+   ],
+   [
+    52,
+    "Thepla"
+   ],
+   [
+    56,
+    "Chavanu"
+   ],
+   [
+    20,
+    "Sing Chikki"
+   ],
+   [
+    54,
+    "Bhakharwadi"
+   ],
+   [
+    16,
+    "Jalebi"
+   ],
+   [
+    22,
+    "Nankhatai"
+   ],
+   [
+    38,
+    "Kopra Pak"
+   ]
+  ],
+  "lines": [
+   "Gujarat"
+  ],
+  "size": 22,
+  "width": 86
+ },
+ "27": {
+  "name": "Maharashtra",
+  "origin": [
+   984,
+   561
+  ],
+  "label": [
+   978,
+   561
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    54,
+    "Bakarwadi"
+   ],
+   [
+    1,
+    "Chakli"
+   ],
+   [
+    13,
+    "Karanji"
+   ],
+   [
+    118,
+    "Shankarpali"
+   ],
+   [
+    41,
+    "Poha Chivda"
+   ],
+   [
+    20,
+    "Lonavala Chikki"
+   ],
+   [
+    74,
+    "Puran Poli"
+   ],
+   [
+    115,
+    "Til Modak"
+   ],
+   [
+    17,
+    "Tilgul"
+   ],
+   [
+    50,
+    "Dried Kokum"
+   ]
+  ],
+  "lines": [
+   "Maharashtra"
+  ],
+  "size": 20,
+  "width": 131
+ },
+ "28": {
+  "name": "Andhra Pradesh",
+  "origin": [
+   1059,
+   702
+  ],
+  "label": [
+   1256,
+   698
+  ],
+  "icon": [
+   66,
+   1256,
+   635
+  ],
+  "foods": [
+   [
+    71,
+    "Bandar Laddu"
+   ],
+   [
+    68,
+    "Pootharekulu"
+   ],
+   [
+    69,
+    "Madatha Kaja"
+   ],
+   [
+    37,
+    "Ariselu"
+   ],
+   [
+    58,
+    "Chekkalu"
+   ],
+   [
+    72,
+    "Chegodilu"
+   ],
+   [
+    59,
+    "Jantikalu"
+   ],
+   [
+    20,
+    "Palli Chikki"
+   ],
+   [
+    145,
+    "Kara Boondi"
+   ],
+   [
+    49,
+    "Mamidi Tandra"
+   ]
+  ],
+  "lines": [
+   "Andhra Pradesh"
+  ],
+  "size": 22,
+  "width": 177,
+  "end": [
+   1256,
+   635
+  ]
+ },
+ "29": {
+  "name": "Karnataka",
+  "origin": [
+   984,
+   705
+  ],
+  "label": [
+   990,
+   705
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    2,
+    "Mysore Pak"
+   ],
+   [
+    75,
+    "Kodubale"
+   ],
+   [
+    1,
+    "Chakli"
+   ],
+   [
+    73,
+    "Chiroti"
+   ],
+   [
+    74,
+    "Holige"
+   ],
+   [
+    60,
+    "Ragi Ladoo"
+   ],
+   [
+    58,
+    "Nippattu"
+   ],
+   [
+    20,
+    "Chikki"
+   ],
+   [
+    47,
+    "Banana Chips"
+   ],
+   [
+    67,
+    "Jackfruit Chips"
+   ]
+  ],
+  "lines": [
+   "Karnataka"
+  ],
+  "size": 19,
+  "width": 101
+ },
+ "30": {
+  "name": "Goa",
+  "origin": [
+   929,
+   683
+  ],
+  "label": [
+   787,
+   674
+  ],
+  "icon": [
+   65,
+   788,
+   615
+  ],
+  "foods": [
+   [
+    50,
+    "Dried Kokum"
+   ],
+   [
+    25,
+    "Cashews"
+   ],
+   [
+    112,
+    "Kulkuls"
+   ],
+   [
+    111,
+    "Dodol"
+   ],
+   [
+    113,
+    "Coconut Cookies"
+   ],
+   [
+    13,
+    "Neureos"
+   ],
+   [
+    114,
+    "Rose Cookies"
+   ],
+   [
+    67,
+    "Jackfruit Chips"
+   ],
+   [
+    47,
+    "Banana Chips"
+   ],
+   [
+    38,
+    "Coconut Barfi"
+   ]
+  ],
+  "lines": [
+   "Goa"
+  ],
+  "size": 22,
+  "width": 49,
+  "end": [
+   817.5,
+   674
+  ]
+ },
+ "31": {
+  "name": "Lakshadweep",
+  "origin": [
+   890.5,
+   821
+  ],
+  "label": [
+   812,
+   915
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    48,
+    "Coconut Chips"
+   ],
+   [
+    47,
+    "Banana Chips"
+   ],
+   [
+    111,
+    "Coconut Halwa"
+   ],
+   [
+    126,
+    "Dried Coconut"
+   ],
+   [
+    34,
+    "Coconut Ladoo"
+   ],
+   [
+    46,
+    "Rice Papad"
+   ],
+   [
+    137,
+    "Gur Coconut Balls"
+   ],
+   [
+    67,
+    "Jackfruit Chips"
+   ],
+   [
+    65,
+    "Tapioca Chips"
+   ],
+   [
+    105,
+    "Rice Ladoo"
+   ]
+  ],
+  "lines": [
+   "Lakshadweep"
+  ],
+  "size": 22,
+  "width": 152,
+  "end": [
+   890,
+   875,
+   844,
+   894
+  ]
+ },
+ "32": {
+  "name": "Kerala",
+  "origin": [
+   995,
+   825
+  ],
+  "label": [
+   827,
+   772
+  ],
+  "icon": [
+   61,
+   835,
+   722
+  ],
+  "foods": [
+   [
+    47,
+    "Banana Chips"
+   ],
+   [
+    66,
+    "Sharkara Varatti"
+   ],
+   [
+    114,
+    "Achappam"
+   ],
+   [
+    67,
+    "Jackfruit Chips"
+   ],
+   [
+    65,
+    "Tapioca Chips"
+   ],
+   [
+    59,
+    "Murukku"
+   ],
+   [
+    25,
+    "Cashews"
+   ],
+   [
+    48,
+    "Coconut Chips"
+   ],
+   [
+    56,
+    "Kerala Mixture"
+   ],
+   [
+    137,
+    "Coconut Unda"
+   ]
+  ],
+  "lines": [
+   "Kerala"
+  ],
+  "size": 22,
+  "width": 74,
+  "end": [
+   870,
+   772
+  ]
+ },
+ "33": {
+  "name": "Tamil Nadu",
+  "origin": [
+   1045,
+   810
+  ],
+  "label": [
+   1044,
+   803
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    59,
+    "Murukku"
+   ],
+   [
+    58,
+    "Thattai"
+   ],
+   [
+    61,
+    "Seedai"
+   ],
+   [
+    64,
+    "Thenkuzhal"
+   ],
+   [
+    63,
+    "Kara Sev"
+   ],
+   [
+    20,
+    "Kadalai Mittai"
+   ],
+   [
+    37,
+    "Adhirasam"
+   ],
+   [
+    2,
+    "Mysore Pak"
+   ],
+   [
+    145,
+    "Kara Boondi"
+   ],
+   [
+    47,
+    "Banana Chips"
+   ]
+  ],
+  "lines": [
+   "Tamil",
+   "Nadu"
+  ],
+  "size": 22,
+  "width": 64
+ },
+ "34": {
+  "name": "Puducherry",
+  "origin": [
+   1086,
+   785.5
+  ],
+  "label": [
+   1228,
+   797
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    59,
+    "Murukku"
+   ],
+   [
+    58,
+    "Thattai"
+   ],
+   [
+    61,
+    "Seedai"
+   ],
+   [
+    38,
+    "Coconut Burfi"
+   ],
+   [
+    64,
+    "Thenkuzhal"
+   ],
+   [
+    56,
+    "Mixture"
+   ],
+   [
+    20,
+    "Kadalai Mittai"
+   ],
+   [
+    63,
+    "Kara Sev"
+   ],
+   [
+    37,
+    "Adhirasam"
+   ],
+   [
+    25,
+    "Cashews"
+   ]
+  ],
+  "lines": [
+   "Puducherry"
+  ],
+  "size": 22,
+  "width": 130,
+  "end": [
+   1157,
+   797
+  ]
+ },
+ "35": {
+  "name": "Andaman & Nicobar Islands",
+  "origin": [
+   1443,
+   760
+  ],
+  "label": [
+   1355,
+   899
+  ],
+  "icon": [
+   67,
+   1345,
+   839
+  ],
+  "foods": [
+   [
+    48,
+    "Coconut Chips"
+   ],
+   [
+    47,
+    "Banana Chips"
+   ],
+   [
+    67,
+    "Jackfruit Chips"
+   ],
+   [
+    126,
+    "Dried Coconut"
+   ],
+   [
+    137,
+    "Coconut Naru"
+   ],
+   [
+    96,
+    "Dried Pineapple"
+   ],
+   [
+    49,
+    "Aam Papad"
+   ],
+   [
+    20,
+    "Peanut Chikki"
+   ],
+   [
+    65,
+    "Tapioca Chips"
+   ],
+   [
+    38,
+    "Coconut Barfi"
+   ]
+  ],
+  "lines": [
+   "Andaman &",
+   "Nicobar Islands"
+  ],
+  "size": 22,
+  "width": 171,
+  "end": [
+   1345,
+   839
+  ]
+ },
+ "36": {
+  "name": "Telangana",
+  "origin": [
+   1064,
+   608
+  ],
+  "label": [
+   1065,
+   611
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    143,
+    "Sakinalu"
+   ],
+   [
+    142,
+    "Osmania Biscuit"
+   ],
+   [
+    141,
+    "Chand Biscuit"
+   ],
+   [
+    59,
+    "Murukulu"
+   ],
+   [
+    72,
+    "Chegodilu"
+   ],
+   [
+    37,
+    "Ariselu"
+   ],
+   [
+    58,
+    "Chekkalu"
+   ],
+   [
+    145,
+    "Kara Boondi"
+   ],
+   [
+    20,
+    "Palli Patti"
+   ],
+   [
+    35,
+    "Nuvvula Laddu"
+   ]
+  ],
+  "lines": [
+   "Telangana"
+  ],
+  "size": 19,
+  "width": 100
+ },
+ "37": {
+  "name": "Ladakh",
+  "origin": [
+   1003,
+   122
+  ],
+  "label": [
+   1007,
+   123
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    24,
+    "Dried Apricots"
+   ],
+   [
+    76,
+    "Khapse"
+   ],
+   [
+    77,
+    "Chhurpi"
+   ],
+   [
+    78,
+    "Roasted Barley"
+   ],
+   [
+    23,
+    "Walnuts"
+   ],
+   [
+    79,
+    "Dried Apple"
+   ],
+   [
+    80,
+    "Almonds"
+   ],
+   [
+    135,
+    "Buckwheat Roti"
+   ],
+   [
+    125,
+    "Raisins"
+   ],
+   [
+    99,
+    "Pumpkin Seeds"
+   ]
+  ],
+  "lines": [
+   "Ladakh"
+  ],
+  "size": 22,
+  "width": 84
+ },
+ "38": {
+  "name": "Dadra & Nagar Haveli and Daman & Diu",
+  "origin": [
+   904.5,
+   546.5
+  ],
+  "label": [
+   795,
+   548
+  ],
+  "icon": [
+   0
+  ],
+  "foods": [
+   [
+    46,
+    "Rice Papad"
+   ],
+   [
+    51,
+    "Khakhra"
+   ],
+   [
+    55,
+    "Gathiya"
+   ],
+   [
+    20,
+    "Sing Chikki"
+   ],
+   [
+    53,
+    "Fafda"
+   ],
+   [
+    25,
+    "Cashews"
+   ],
+   [
+    38,
+    "Coconut Barfi"
+   ],
+   [
+    47,
+    "Banana Chips"
+   ],
+   [
+    56,
+    "Chivda"
+   ],
+   [
+    49,
+    "Mango Leather"
+   ]
+  ],
+  "lines": [
+   "Dadra & Nagar",
+   "Haveli and",
+   "Daman & Diu"
+  ],
+  "size": 19,
+  "width": 140,
+  "end": [
+   870,
+   548
+  ]
+ }
+}

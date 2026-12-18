@@ -1,0 +1,180 @@
+/* The only positioning reference is the original uncropped 16:9 banner. */
+.hs-slide-banner { container-type: size; overflow:clip }
+.hs-slide-banner .ri-banner-link { display:block; position:absolute; inset:0 }
+.ri-banner-link:focus-visible { outline:3px solid var(--gold); outline-offset:-3px }
+.ri-frame {
+  width:min(100cqw,177.777778cqh);
+  aspect-ratio:16/9;
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  pointer-events:none;
+  container-type:inline-size;
+  font-family:var(--sans);
+}
+.ri-frame .ri-map,.ri-photos,.ri-words,.ri-flight,.ri-flight canvas {
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+}
+.ri-backdrop {
+  position:absolute;
+  inset:2.53% 19.16% 13.04% 35.5%;
+  background:radial-gradient(ellipse at 50% 42%,#6a2521 0%,#581a1f 58%,#4b0d19 100%);
+  mask-image:linear-gradient(to right,transparent,#000 5% 96%,transparent),
+    linear-gradient(to bottom,transparent,#000 1.9% 97%,transparent);
+  mask-composite:intersect;
+}
+.ri-map { overflow:visible; outline:none }
+.ri-areas path {
+  stroke:#d38b53;
+  stroke-width:1.15;
+  stroke-linejoin:round;
+  transition:fill .22s ease;
+}
+.hs-slide-banner.on .ri-areas path,.hs-slide-banner.on .ri-labels>g { pointer-events:all;cursor:pointer }
+.ri-areas path.ri-picked { fill:#d58a34;stroke:#f3bb61 }
+.ri-labels text {
+  font-family:var(--sans);
+  font-weight:650;
+  stroke:#481316;
+  stroke-linejoin:round;
+  stroke-width:4px;
+  paint-order:stroke;
+  pointer-events:none;
+  user-select:none;
+}
+.ri-labels .ri-selected text { fill:#ffedaa;stroke-width:5px;stroke:#481005 }
+.ri-labels .ri-selected rect { fill:#642013e8;stroke:#edbf74;stroke-width:1.3px }
+.ri-coast {
+  stroke:#ffcc3d;
+  stroke-width:5.9px;
+  filter:drop-shadow(0 0 3px #ffad1a) drop-shadow(0 0 9px #ffa62bba);
+}
+.ri-coast .ri-island {stroke-width:3.4px}
+.ri-areas,.ri-coast,.ri-connectors,.ri-labels { pointer-events:none }
+.ri-spark { stroke-width:10px; stroke:#fff38f; stroke-dasharray:38 962; }
+.ri-coast.tracing .ri-mainland { stroke-dasharray:1000; animation:ri-trace 3.7s cubic-bezier(.35,.1,.34,1) both }
+.ri-coast.tracing .ri-spark { animation:ri-first 3.7s cubic-bezier(.35,.1,.34,1) both,ri-lap 6s linear 3.7s infinite }
+.ri-coast.tracing .ri-island { stroke-dasharray:1000; animation:ri-trace 1.3s ease-out 1.2s both }
+@keyframes ri-trace { from {stroke-dashoffset:1000} to {stroke-dashoffset:0} }
+@keyframes ri-first { from {stroke-dashoffset:38} to {stroke-dashoffset:-962} }
+@keyframes ri-lap { from {stroke-dashoffset:38} to {stroke-dashoffset:-962} }
+
+.ri-flight { opacity:0; transition:opacity .18s }
+.ri-flight.is-ready { opacity:1 }
+.ri-flight:not(.compact)::before {
+  content:"";
+  position:absolute;
+  inset:2.55% 65.2% 13% 1.5%;
+  background:radial-gradient(ellipse at 50% 40%,#742d24,#50131b 78%,#4a0f19);
+  border-radius:5px;
+  box-shadow:0 0 9px 1px #4e121b;
+}
+.ri-caption {
+  font-family:var(--sans); font-weight:600;
+  fill:#fff2dc;
+}
+.ri-flight.is-ready .ri-caption { animation:ri-title .4s ease both }
+@keyframes ri-title { from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:translateY(0)} }
+
+/* The existing selector opens in a larger view on desktop, with the same
+   serving animation and all ten names visible at once. */
+.ri-touch[open] {
+  position:fixed;
+  inset:0;
+  width:min(97vw,calc(83svh - 91px),810px);
+  max-width:98vw;
+  max-height:98svh;
+  margin:auto;
+  background:radial-gradient(ellipse at 50% 39%,#712a20,#49101b 79%,#3c0c15);
+  border:1px solid #d3a35f;
+  color:#ffe1af;
+  border-radius:18px;
+  padding:clamp(7px,1.3vw,16px);
+  box-shadow:0 22px 68px #20050bc2,inset 0 0 0 5px #56151a,inset 0 0 0 6px #c592563d;
+  text-align:center;
+  pointer-events:auto;
+  container-type:inline-size;
+}
+.ri-touch.ri-wide[open] {width:min(95vw,calc(210svh - 300px),1510px)}
+.ri-touch::backdrop {background:rgba(31,8,12,.81)}
+.ri-touch-top {
+  display:flex;align-items:center;justify-content:center;position:relative;
+  padding:0 36px 7px;
+  margin:0 7px 6px;border-bottom:1px solid #ebb96f4d;
+}
+.ri-region-picker {
+  position:relative; max-width:100%; display:flex; align-items:center; gap:12px;
+  padding:3px 8px; margin:0;
+  color:#ffe5b1; text-wrap:balance;
+  font:500 clamp(16px,min(7cqw,4svh),36px)/1.18 var(--serif);
+  border-radius:6px;
+}
+.ri-region-picker::after {
+  content:""; width:9px; height:9px; flex:none;
+  border:solid #f0c57f; border-width:0 2px 2px 0;
+  transform:translateY(-2px) rotate(45deg);
+}
+.ri-region-picker:focus-within {box-shadow:0 1px 0 #e6b86f}
+.ri-region-picker select {
+  position:absolute;inset:0;width:100%;height:100%;cursor:pointer;
+  opacity:0; padding:0; font-size:16px;
+}
+.ri-touch .ri-words {z-index:1}
+.ri-touch-top select option {color:#54131b;background:#fff7ec;font:500 16px var(--sans)}
+.ri-touch-top button {
+  position:absolute;right:1px;top:calc(50% - 4px);transform:translateY(-50%);
+  border:1px solid #e6b87266;border-radius:50%;color:#ffe4ae;
+  font:400 24px/1 Arial,sans-serif;padding:0 0 2px;width:32px;height:32px;
+  display:grid;place-items:center;background:transparent;cursor:pointer;
+}
+.ri-touch-top button:hover {background:#ffcd7f21}
+.ri-touch .ri-flight {position:relative;aspect-ratio:710/844;height:auto}
+.ri-touch .ri-flight.wide {aspect-ratio:1500/690}
+.ri-touch a {color:#ffe4ae;font-size:14px;font-weight:600;display:inline-block;padding:5px 8px}
+@media (max-height:520px) and (min-aspect-ratio:6/5) {
+  .ri-touch.ri-wide[open] {width:min(97vw,calc(210svh - 152px));padding:5px 12px}
+  .ri-touch-top {padding-bottom:1px;margin-bottom:0}
+  .ri-region-picker {font-size:17px;padding-block:1px}
+  .ri-touch-top button {top:50%;width:23px;height:23px;font-size:18px}
+  .ri-touch a {font-size:12px;line-height:18px;padding:0 6px}
+}
+@media(prefers-reduced-motion:reduce){
+  .ri-coast.tracing path,.ri-flight.is-ready .ri-caption { animation:none }
+  .ri-flight,.ri-areas path { transition:none }
+  .ri-spark { display:none }
+}
+
+/* Replace only the one-food map instruction in the original artwork. */
+.ri-guide {
+  position:absolute; left:81.8%; top:57%; width:14%; height:9.5%;
+  background:#48101a;
+  box-shadow:0 0 .8cqw .4cqw #48101a;
+  color:#ffe6c2;
+  display:grid; place-items:center;
+  text-align:center; text-wrap:balance;
+  font-size:1.13cqw; font-weight:550; line-height:1.3;
+}
+.ri-guide span+span, .ri-choose { display:none }
+@media(hover:none),(max-width:760px) {
+  .ri-guide span:first-child {display:none}
+  .ri-guide span+span {display:block}
+}
+@media(max-width:470px) {
+  .ri-choose {
+    position:absolute; left:50%; top:calc(100% + 4px); transform:translateX(-50%);
+    display:block; width:max-content; cursor:pointer; padding:7px 14px;
+    background:#51161c; border:1px solid #dda759; color:#ffdf9c;
+    border-radius:22px; line-height:18px; font-size:13px; font-weight:650;
+  }
+  .hs-slide-banner.on .ri-choose {pointer-events:auto}
+}
+
+@media(min-width:421px) and (max-width:470px) {
+  .ri-choose {top:auto;bottom:calc(100% + 6px)}
+}
