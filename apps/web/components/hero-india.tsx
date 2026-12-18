@@ -12,7 +12,11 @@ import './hero-india.css';
 // share one 2000 by 1125 coordinate system, including when letterboxed.
 const catalogue: Record<string,Territory> = regions as unknown as Record<string,Territory>;
 const paths: Record<string,string> = boundaries.states;
-const ids=Object.keys(catalogue).sort((a,b)=>catalogue[a].name.localeCompare(catalogue[b].name));
+// Fixed locale so the state/UT order is identical between the server's render and the browser's — without
+// it, localeCompare() quietly sorts differently depending on each environment's default locale, which was
+// causing a hydration mismatch in production (React then throws away this whole subtree's event handlers,
+// which silently stopped the bottom food-plate animation from ever running).
+const ids=Object.keys(catalogue).sort((a,b)=>catalogue[a].name.localeCompare(catalogue[b].name,'en'));
 const backdropPlates=[[1,158,837,202],[2,354,808,186],[3,551,836,200]];
 // Label offsets keep the enlarged outline clear of the left-hand plates
 // and the right-hand lettering printed on the original banner.
